@@ -3,6 +3,6 @@
 
 [[画面一覧|layout design]]
 
-[画面仕様](./pages/page-layouts.md)
+[[画面遷移プロトタイプ|page-layouts]]
 
 ## DB設計
