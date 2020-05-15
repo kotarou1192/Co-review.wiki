@@ -6,4 +6,4 @@
 
 ## 設計
 
-[設計](./design/index.md)
+[設計|designs]
