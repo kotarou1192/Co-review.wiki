@@ -108,3 +108,9 @@
 * ブックマークタブ
   * ブックマークしたリクエスト一覧
     * 各review_request
+
+# 画面遷移
+
+<img src="./layout-design-img/page-diagram.png" width="400px">
+
+[画面遷移図](./binary/page-diagram.odp)
