@@ -2,8 +2,8 @@
 
 ## 運用
 
-[運用](./rule/index)
+[運用](./rule/index.md)
 
 ## 設計
 
-[設計](./design/index)
+[設計](./design/index.md)
