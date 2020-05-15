@@ -6,4 +6,4 @@
 
 ## 設計
 
-[設計|designs]
+[[設計|designs]]
