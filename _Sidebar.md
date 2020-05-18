@@ -4,4 +4,4 @@
     * [[PRのこころえ]]
   * [[設計|designs]]
     * [[画面一覧|layout design]]
-    * [[画面遷移プロトタイプ|page-layouts]]
+    * [[画面遷移|page-layouts]]
