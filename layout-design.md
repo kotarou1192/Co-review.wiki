@@ -3,10 +3,9 @@
 
 ![ページ一覧](./layout-design-img/page-list.png "ページ一覧")
 
-![top](./layout-design-img/top-page.png "top")
-
-![post](./layout-design-img/post.png "post")
-![request](./layout-design-img/request.png "request")
-![search-result](./layout-design-img/search-result.png "search-result")
-![top-page](./layout-design-img/top-page.png "top-page")
-![user](./layout-design-img/user.png "user")
+![top-page](./layout-design-img/top-page.svg "top-page")
+![post](./layout-design-img/post.svg "post")
+![request](./layout-design-img/request.svg "request")
+![search-result](./layout-design-img/search-result.svg "search-result")
+![user](./layout-design-img/user.svg "user")
+![header](./layout-design-img/header.svg "header")
