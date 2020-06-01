@@ -76,7 +76,7 @@
 ||ブックマークボタン|画像・リンク|-|ブックマーク一覧を表示する|
 ||リクエスト・レビュー・いいね|リンク|-|当該ユーザのリクエスト・レビュー・いいねを表示する|
 
-### ヘッダー
+### header
 
 ![header.svg](./layout-design-img/header.svg)
 
@@ -85,6 +85,7 @@
 |-|ロゴ|[#top](#top)|
 |-|検索|[#search_result](#search_result)|
 |非ログイン時|ログインボタン|twitter認証|
+|非ログイン時|投稿ボタン|twitter認証|
 |ログイン時|投稿ボタン|[#post_request](#post_request)|
 |ログイン時|ユーザアイコン|[#user_page](#user_page)|
 
