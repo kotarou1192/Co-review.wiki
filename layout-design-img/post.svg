@@ -8,34 +8,34 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   sodipodi:docname="post.svg"
-   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
-   id="svg8"
-   version="1.1"
-   viewBox="0 0 297 210"
+   width="297mm"
    height="210mm"
-   width="297mm">
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg8"
+   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+   sodipodi:docname="post.svg">
   <defs
      id="defs2" />
   <sodipodi:namedview
-     inkscape:window-maximized="0"
-     inkscape:window-y="20"
-     inkscape:window-x="1941"
-     inkscape:window-height="1041"
-     inkscape:window-width="1638"
-     showgrid="false"
-     inkscape:document-rotation="0"
-     inkscape:current-layer="layer1"
-     inkscape:document-units="mm"
-     inkscape:cy="703.91023"
-     inkscape:cx="799.03405"
-     inkscape:zoom="1"
-     inkscape:pageshadow="2"
-     inkscape:pageopacity="0.0"
-     borderopacity="1.0"
-     bordercolor="#666666"
+     id="base"
      pagecolor="#ffffff"
-     id="base" />
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="219.3405"
+     inkscape:cy="460.95318"
+     inkscape:document-units="mm"
+     inkscape:current-layer="g1110-1"
+     inkscape:document-rotation="0"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
   <metadata
      id="metadata5">
     <rdf:RDF>
@@ -49,122 +49,122 @@
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1"
+     inkscape:label="レイヤー 1"
      inkscape:groupmode="layer"
-     inkscape:label="レイヤー 1">
+     id="layer1">
     <rect
-       y="5.8799295"
-       x="4.2763124"
-       height="198.314"
-       width="287.58203"
+       style="fill:#0000ff;fill-opacity:0;fill-rule:evenodd;stroke:#000000;stroke-width:0.2;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect1917"
-       style="fill:#0000ff;fill-rule:evenodd;stroke-width:0.2;fill-opacity:0;stroke:#000000;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none" />
+       width="287.58203"
+       height="198.314"
+       x="4.2763124"
+       y="5.8799295" />
     <rect
-       y="5.8690724"
-       x="4.2654552"
-       height="17.382433"
-       width="287.50021"
+       style="fill:#0000ff;fill-opacity:0;stroke:#000000;stroke-width:0.178285;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect2742"
-       style="fill:#0000ff;fill-opacity:0;stroke:#000000;stroke-width:0.178285;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       width="287.50021"
+       height="17.382433"
+       x="4.2654552"
+       y="5.8690724" />
     <image
-       y="6.3996468"
-       x="4.8432765"
-       width="66.172836"
-       height="16.252975"
-       preserveAspectRatio="none"
+       id="image856"
        xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAABuCAYAAAAj4LS+AAAAAXNSR0IArs4c6QAAAkxJREFUeJzt 3TFqmzEYgGG7tD1L5hwuh8jhMucsbUFdurzQggbFUv4+z2xkYRleNHzoPsYYNwD448vuDQBwFmEA IIQBgBAGAEIYAAhhACCEAYAQBgBCGAAIYQAghAGAEAYAQhgACGEAIIQBgBAGAEIYAAhhACCEAYD4 unrB79+WLznlx89fW74X4GrcGAAIYQAghAGAEAYAQhgACGEAIIQBgBAGAEIYAIg9Y8o3k8r/8vT6 NvW595fnD94J8L9yYwAghAGAEAYAQhgACGEAIIQBgBAGAEIYAAhhACDuY4yxcsHZN59NPj/G6vNY /ab3ru+dtXp/u9abdfr/Zdbpv/OsXftzYwAghAGAEAYAQhgACGEAIIQBgBAGAEIYAAhhACC2vfm8 y+mTmLuYeOV22/c/vcq5nT5JPcuNAYAQBgBCGAAIYQAghAGAEAYAQhgACGEAIIQBgDh7jHCjq0xi zlo9iXn6G7n83elvTfMYbgwAhDAAEMIAQAgDACEMAIQwABDCAEAIAwAhDACEccPDPL2+TX3u/eX5 g3fyOV3lzeLT3wRe7SrnNuv0/4EbAwAhDACEMAAQwgBACAMAIQwAhDAAEMIAQAgDAHEfY4yVC+56 u/X0N5pPfwP59Enbq5zb6eexen/O7THrrebGAEAIAwAhDACEMAAQwgBACAMAIQwAhDAAEMIAQCyf fAbgc3NjACCEAYAQBgBCGAAIYQAghAGAEAYAQhgACGEAIIQBgBAGAEIYAAhhACCEAYAQBgBCGAAI YQAghAGAEAYA4jeZc4WX1VmkjQAAAABJRU5ErkJggg== "
-       id="image856" />
+       preserveAspectRatio="none"
+       height="16.252975"
+       width="66.172836"
+       x="4.8432765"
+       y="6.3996468" />
     <path
-       style="fill:#000000;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="path870"
        d="m 121.40597,20.032738 h 82.02082"
-       id="path870" />
+       style="fill:#000000;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <g
-       id="g904"
-       transform="matrix(0.13690476,0,0,0.13690476,110.40416,5.4199082)">
+       transform="matrix(0.13690476,0,0,0.13690476,110.40416,5.4199082)"
+       id="g904">
       <image
-         id="image896"
-         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAAAXNSR0IArs4c6QAAA+hJREFUeJzt 3UFSGzEQQFESyP0PDFSyy8oLGTRIX/PeAcC25pc2XT0vLwAAAAAAAAAAAAAAAAAAAAAAALDWr9Uf 4Kf9eXtd9a//rvrHky15Zt4/Plf82+39Xv0BgK8TMIQJGMIEDGEChjABQ5iAIUzAECZgCNt+Esvk 1PFMdn2DGxjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMKWTWJdMGG1++TU9lNvg271O+8+seUGhjAB Q5iAIUzAECZgCBMwhAkYwgQMYQKGsLfVH2DAqsmfUyanZpv9u8w+39G/d8T5uoEhTMAQJmAIEzCE CRjCBAxhAoYwAUOYgCFs+jRKYNfV7hM4Js8e2/o5WLU7yw0MYQKGMAFDmIAhTMAQJmAIEzCECRjC BAxhK3diHTFZ88Tk2e5v9Zu6S+qC32/0fEe/xxG7s9zAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQ NjyJdcGuqyVW7S7isQsmtpYY/Xyznz83MIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhF2xE2vrXVcc 71a7s9zAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQtvLthFMFdl3NnhCabeuJt1N2Z83mBoYwAUOY gCFMwBAmYAgTMIQJGMIEDGEChrBjJrEOsvVEFHtxA0OYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5hJ rJ+z9VvuXvb/fDzgBoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChrBjJrFG30oXeMvdqrcTTnXQeWzN DQxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGFXTGKN7kwanTjafVfTEZNTT7jbeWy9A8wNDGEChjAB Q5iAIUzAECZgCBMwhAkYwgQMYdOnTJ7YXXTKxMzdJrFGnXIeQ99jdLfXbG5gCBMwhAkYwgQMYQKG MAFDmIAhTMAQJmAIW/l2wrvtzuJ7Tpncm8oNDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYcumURbu zhp1xKROwO47xaY+B7N3Z7mBIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhbOVOrFGzd2eNsoPpsd0n p2bbeteaGxjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMK2nw56YnfWbHebOFpl1TO45HzfPz6nfl83 MIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhG0/iTWbya5vW/LMjL7V74LznXpuJrGA/wQMYQKGMAFD mIAhTMAQJmAIEzCECRjCbjeJNdvCya6tjU5OrbLq3Gb/Lm5gCBMwhAkYwgQMYQKGMAFDmIAhTMAQ JmAAAAAAAAAAAAAAAAAAAAAAAAAAvuwfWndoqB18JQoAAAAASUVORK5CYII= "
-         preserveAspectRatio="none"
-         height="63.5"
-         width="63.5"
+         y="32.88393"
          x="90.714287"
-         y="32.88393" />
+         width="63.5"
+         height="63.5"
+         preserveAspectRatio="none"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAAAXNSR0IArs4c6QAAA+hJREFUeJzt 3UFSGzEQQFESyP0PDFSyy8oLGTRIX/PeAcC25pc2XT0vLwAAAAAAAAAAAAAAAAAAAAAAALDWr9Uf 4Kf9eXtd9a//rvrHky15Zt4/Plf82+39Xv0BgK8TMIQJGMIEDGEChjABQ5iAIUzAECZgCNt+Esvk 1PFMdn2DGxjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMKWTWJdMGG1++TU9lNvg271O+8+seUGhjAB Q5iAIUzAECZgCBMwhAkYwgQMYQKGsLfVH2DAqsmfUyanZpv9u8w+39G/d8T5uoEhTMAQJmAIEzCE CRjCBAxhAoYwAUOYgCFs+jRKYNfV7hM4Js8e2/o5WLU7yw0MYQKGMAFDmIAhTMAQJmAIEzCECRjC BAxhK3diHTFZ88Tk2e5v9Zu6S+qC32/0fEe/xxG7s9zAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQ NjyJdcGuqyVW7S7isQsmtpYY/Xyznz83MIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhF2xE2vrXVcc 71a7s9zAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQtvLthFMFdl3NnhCabeuJt1N2Z83mBoYwAUOY gCFMwBAmYAgTMIQJGMIEDGEChrBjJrEOsvVEFHtxA0OYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5hJ rJ+z9VvuXvb/fDzgBoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChrBjJrFG30oXeMvdqrcTTnXQeWzN DQxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGFXTGKN7kwanTjafVfTEZNTT7jbeWy9A8wNDGEChjAB Q5iAIUzAECZgCBMwhAkYwgQMYdOnTJ7YXXTKxMzdJrFGnXIeQ99jdLfXbG5gCBMwhAkYwgQMYQKG MAFDmIAhTMAQJmAIW/l2wrvtzuJ7Tpncm8oNDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYcumURbu zhp1xKROwO47xaY+B7N3Z7mBIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhbOVOrFGzd2eNsoPpsd0n p2bbeteaGxjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMK2nw56YnfWbHebOFpl1TO45HzfPz6nfl83 MIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhG0/iTWbya5vW/LMjL7V74LznXpuJrGA/wQMYQKGMAFD mIAhTMAQJmAIEzCECRjCbjeJNdvCya6tjU5OrbLq3Gb/Lm5gCBMwhAkYwgQMYQKGMAFDmIAhTMAQ JmAAAAAAAAAAAAAAAAAAAAAAAAAAvuwfWndoqB18JQoAAAAASUVORK5CYII= "
+         id="image896" />
       <rect
-         y="47.247025"
-         x="109.61309"
-         height="33.639881"
-         width="22.300594"
+         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.2"
          id="rect900"
-         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.2" />
+         width="22.300594"
+         height="33.639881"
+         x="109.61309"
+         y="47.247025" />
     </g>
     <g
        id="g1197">
       <rect
-         ry="0"
-         rx="0"
-         y="38.279182"
-         x="25.26049"
-         height="11.032659"
-         width="129.39709"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect949"
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <text
-         transform="scale(1.0799622,0.92595833)"
-         id="text939"
-         y="39.341358"
-         x="22.871838"
-         style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
-           y="39.341358"
-           x="22.871838"
-           id="tspan937"
-           sodipodi:role="line">タイトル</tspan></text>
+         width="129.39709"
+         height="11.032659"
+         x="25.26049"
+         y="38.279182"
+         rx="0"
+         ry="0" />
       <text
          xml:space="preserve"
-         style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
-         x="24.169312"
-         y="49.362011"
-         id="text939-84"
+         style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+         x="22.871838"
+         y="39.341358"
+         id="text939"
          transform="scale(1.0799622,0.92595833)"><tspan
            sodipodi:role="line"
-           id="tspan937-4"
-           x="24.169312"
+           id="tspan937"
+           x="22.871838"
+           y="39.341358"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">タイトル</tspan></text>
+      <text
+         transform="scale(1.0799622,0.92595833)"
+         id="text939-84"
+         y="49.362011"
+         x="24.169312"
+         style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
            y="49.362011"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">これはドット調のタイトルです</tspan></text>
+           x="24.169312"
+           id="tspan937-4"
+           sodipodi:role="line">これはドット調のタイトルです</tspan></text>
     </g>
     <text
-       id="text1329"
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;white-space:pre;inline-size:199.911;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
-       x="26.313959"
+       transform="scale(1.0799622,0.92595833)"
        y="81.926323"
-       transform="scale(1.0799622,0.92595833)"><tspan
+       x="26.313959"
+       style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;white-space:pre;inline-size:199.911;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+       xml:space="preserve"
+       id="text1329"><tspan
          x="26.313959"
          y="81.926323"><tspan
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">
 </tspan></tspan></text>
     <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:5.17626px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.194109"
-       x="255.07332"
-       y="16.559967"
+       transform="scale(1.0189103,0.98144066)"
        id="text922"
-       transform="scale(1.0189103,0.98144066)"><tspan
-         sodipodi:role="line"
-         id="tspan920"
-         x="255.07332"
+       y="16.559967"
+       x="255.07332"
+       style="font-style:normal;font-weight:normal;font-size:5.17626px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.194109"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.17626px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';stroke-width:0.194109"
          y="16.559967"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.17626px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';stroke-width:0.194109">ログイン</tspan></text>
+         x="255.07332"
+         id="tspan920"
+         sodipodi:role="line">ログイン</tspan></text>
     <g
        id="g1190">
       <text
-         transform="matrix(1.0799622,0,0,0.92595833,0.79375,-7.14375)"
-         id="text939-84-0"
-         y="81.926323"
-         x="26.313959"
+         xml:space="preserve"
          style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;white-space:pre;inline-size:199.911;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
-         xml:space="preserve"><tspan
+         x="26.313959"
+         y="81.926323"
+         id="text939-84-0"
+         transform="matrix(1.0799622,0,0,0.92595833,0.79375,-7.14375)"><tspan
            x="26.313959"
            y="81.926323"><tspan
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">これは</tspan><tspan
@@ -247,36 +247,128 @@
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">文</tspan><tspan
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">です。</tspan></tspan></text>
       <g
-         transform="translate(0.79375,21.046447)"
-         id="g1191-4">
+         id="g1191-4"
+         transform="translate(0.79375,21.046447)">
         <rect
-           ry="0"
-           rx="0"
-           y="38.279182"
-           x="24.46674"
-           height="61.687965"
-           width="223.43962"
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect949-9"
-           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+           width="223.43962"
+           height="61.687965"
+           x="24.46674"
+           y="38.279182"
+           rx="0"
+           ry="0" />
         <text
-           transform="scale(1.0799622,0.92595833)"
-           id="text939-8"
-           y="39.341358"
-           x="22.586014"
+           xml:space="preserve"
            style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
-           xml:space="preserve"><tspan
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
-             y="39.341358"
-             x="22.586014"
+           x="22.586014"
+           y="39.341358"
+           id="text939-8"
+           transform="scale(1.0799622,0.92595833)"><tspan
+             sodipodi:role="line"
              id="tspan937-5"
-             sodipodi:role="line">本文</tspan></text>
+             x="22.586014"
+             y="39.341358"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">本文</tspan></text>
       </g>
     </g>
     <g
        id="g1110">
       <text
-         transform="scale(1.0799622,0.92595833)"
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+         x="26.313959"
+         y="150.21819"
          id="text939-84-5"
+         transform="scale(1.0799622,0.92595833)"><tspan
+           sodipodi:role="line"
+           id="tspan937-4-8"
+           x="26.313959"
+           y="150.21819"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">たぐです, タグです</tspan></text>
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect949-9-4"
+         width="129.39709"
+         height="11.032659"
+         x="25.26049"
+         y="130.96677"
+         rx="0"
+         ry="0" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+         x="22.871838"
+         y="139.44044"
+         id="text939-8-6"
+         transform="scale(1.0799622,0.92595833)"><tspan
+           sodipodi:role="line"
+           id="tspan937-5-4"
+           x="22.871838"
+           y="139.44044"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">タグ</tspan></text>
+    </g>
+    <image
+       y="150.81252"
+       x="224.36667"
+       width="19.711456"
+       height="19.711456"
+       preserveAspectRatio="none"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAAAXNSR0IArs4c6QAAAeBJREFUeJzt 3TFOxEAQAEEfmP8/GBAkxGhW2lMbUxVbOgetCW603uMAAAAAAAAAAAAAAAAAAAAAAACAq3i8na/T Z7+e+SLczmPy0Muz3wJ+I0BSAiQlQFICJCVAUgIkJUBSAiR1HvMNx+ifbfgx6soEJCVAUgIkJUBS AiQlQFICJCVAUgIkdS48e+mNyfvHZ/GzmYWzPLttPRtkApISICkBkhIgKQGSEiApAZISICkBklrZ hEw3HLu/ojX63d2bgd2blbtsLo7NHZiApARISoCkBEhKgKQESEqApARISoCkVjYhU7vPhNxis7Kg 2lwkTEBSAiQlQFICJCVAUgIkJUBSAiQlQFLbNyHTsxQLm4arb1Z2u/TXxXZviExAUgIkJUBSAiQl QFICJCVAUgIkJUBSzzgTMhJ+ferSZySm7nIviglISoCkBEhKgKQESEqApARISoCkBEgq24TsdpfN wH9jApISICkBkhIgKQGSEiApAZISICkBkhIgKQGSEiApAZISICkBkhIgKQGSEiApAZLafiYkvGmc P8gEJCVAUgIkJUBSAiQlQFICJCVAUgIkdR7zezOuftM41zLqygQkJUBSAiQlQFICJCVAUgIkJUBS AgQAAAAAAAAAAAAAAACWfAMqvSIIZTliZgAAAABJRU5ErkJggg== "
+       id="image1324" />
+    <text
+       xml:space="preserve"
+       style="font-size:5.29167px;line-height:1.25;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック, Normal';stroke-width:0.264583"
+       x="29.419945"
+       y="168.31949"
+       id="text1231-7"><tspan
+         sodipodi:role="line"
+         id="tspan1229-16"
+         x="29.419945"
+         y="168.31949"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.5833px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.264583">→</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+       x="39.161793"
+       y="180.85278"
+       id="text939-84-5-8"
+       transform="scale(1.0799622,0.92595833)"><tspan
+         sodipodi:role="line"
+         id="tspan937-4-8-5"
+         x="39.161793"
+         y="180.85278"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">free</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+       x="23.939602"
+       y="167.70811"
+       id="text939-8-6-9"
+       transform="scale(1.0799622,0.92595833)"><tspan
+         sodipodi:role="line"
+         id="tspan937-5-4-9"
+         x="23.939602"
+         y="167.70811"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993">公開ステータス</tspan></text>
+    <text
+       transform="scale(1.0799622,0.92595833)"
+       id="text939-84-5-8-6"
+       y="180.85278"
+       x="65.624954"
+       style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
+         y="180.85278"
+         x="65.624954"
+         id="tspan937-4-8-5-2"
+         sodipodi:role="line">limited</tspan></text>
+    <g
+       transform="translate(0.59187815,46.567357)"
+       id="g1110-1">
+      <text
+         transform="scale(1.0799622,0.92595833)"
+         id="text939-84-5-88"
          y="150.21819"
          x="26.313959"
          style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
@@ -284,20 +376,20 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
            y="150.21819"
            x="26.313959"
-           id="tspan937-4-8"
-           sodipodi:role="line">たぐです, タグです</tspan></text>
+           id="tspan937-4-8-8"
+           sodipodi:role="line">ここには一度限りの補足説明を入力します。</tspan></text>
       <rect
          ry="0"
          rx="0"
          y="130.96677"
          x="25.26049"
-         height="11.032659"
-         width="129.39709"
-         id="rect949-9-4"
+         height="24.26182"
+         width="193.95543"
+         id="rect949-9-4-0"
          style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.149398;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <text
          transform="scale(1.0799622,0.92595833)"
-         id="text939-8-6"
+         id="text939-8-6-8"
          y="139.44044"
          x="22.871838"
          style="font-style:normal;font-weight:normal;font-size:3.59324px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.244993"
@@ -305,26 +397,42 @@
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.59324px;font-family:'美咲ゴシック';-inkscape-font-specification:'美咲ゴシック';fill:#000000;fill-opacity:1;stroke-width:0.244993"
            y="139.44044"
            x="22.871838"
-           id="tspan937-5-4"
-           sodipodi:role="line">タグ</tspan></text>
-    </g>
-    <image
-       id="image1324"
-       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAAAXNSR0IArs4c6QAAAeBJREFUeJzt
-3TFOxEAQAEEfmP8/GBAkxGhW2lMbUxVbOgetCW603uMAAAAAAAAAAAAAAAAAAAAAAACAq3i8na/T
-Z7+e+SLczmPy0Muz3wJ+I0BSAiQlQFICJCVAUgIkJUBSAiR1HvMNx+ifbfgx6soEJCVAUgIkJUBS
-AiQlQFICJCVAUgIkdS48e+mNyfvHZ/GzmYWzPLttPRtkApISICkBkhIgKQGSEiApAZISICkBklrZ
-hEw3HLu/ojX63d2bgd2blbtsLo7NHZiApARISoCkBEhKgKQESEqApARISoCkVjYhU7vPhNxis7Kg
-2lwkTEBSAiQlQFICJCVAUgIkJUBSAiQlQFLbNyHTsxQLm4arb1Z2u/TXxXZviExAUgIkJUBSAiQl
-QFICJCVAUgIkJUBSzzgTMhJ+ferSZySm7nIviglISoCkBEhKgKQESEqApARISoCkBEgq24TsdpfN
-wH9jApISICkBkhIgKQGSEiApAZISICkBkhIgKQGSEiApAZISICkBkhIgKQGSEiApAZLafiYkvGmc
-P8gEJCVAUgIkJUBSAiQlQFICJCVAUgIkdR7zezOuftM41zLqygQkJUBSAiQlQFICJCVAUgIkJUBS
-AgQAAAAAAAAAAAAAAACWfAMqvSIIZTliZgAAAABJRU5ErkJggg==
+           id="tspan937-5-4-3"
+           sodipodi:role="line">追記</tspan></text>
+      <image
+         id="image1124"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9
+kTtIw1AUhv+makUqDnYQ6ZChOlkQFXGUViyChdJWaNXB5KYvaNKQpLg4Cq4FBx+LVQcXZ10dXAVB
+8AHi5Oik6CIlnpsUWsR44HA//nv+w7nnAkKzylSzZxJQNctIJ2JiLr8qBl7RBx9lGGGJmXoys5iF
+Z3zdUy3FXZT38q77MwaVgskAn0g8z3TDIt4gnt20dM77xCFWlhTic+IJgwYkfuS67PIb55LDAu8Z
+MrLpOHGIWCx1sdzFrGyoxDPEEUXVqL+Qc1nhvMVZrdZZe07+wmBBW8lwnTKMBJaQRAoiZNRRQRUW
+onRqpJhI033Mwz/q+FPkkslVASPHAmpQITl+8D/4vVuzOD3ldgrGgN4X2/4YAwK7QKth29/Htt06
+AfzPwJXW8deawNwn6Y2OFjkChraBi+uOJu8BlzvAyJMuGZIj+SmFYhF4P6NvygPDt8DAmru39j1O
+H4As7Wr5Bjg4BMZL1Hvd49393Xv7t6a9vx82Z3KPvIWJsgAAAAZiS0dEAP8A/wD/oL2nkwAAAAlw
+SFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+QGAQYwJn87rk0AAAHUSURBVHja7d3RioMwEEDRpPj/
+vzx98KXQBsbGNsac81zo7nIZHSRujYiSUWvNfRBKKRFRM597+FMxkgARIAKEIbbswpG9qYQjDZmA
+uAQjQBAgC94rllIsHAxbTExAXIIRIAgQAYIAESAIEAGCABEgCBABggARIAgQAYIAESB8ZVvtFz77
+LV/Oz5iACBAEiADBEvKzhaPnOywrJiACBAEiQJh4CelZLs5eBrI/i2XFBESAIEAECJMsIVdaOHq+
+o2dZufNiYgIiQAQIAsQSYuGYZFkxAUGACBAEiCXkgjf0mIAgQAQIAsQSwovVnnqYgAgQBIgAYegS
+MuNB7X8sDQ6mgwARIAgQS8iiN9veZmUCIkAQIAIEASJAECACBAEiQBAgAgQBIkAQIAIEASJAECAX
+5u1YDc56mIAIEASIAEGACBAEiABBgAgQBIgAQYAIEASIAEGACBAEiABBgAgQBIgAYedgeoN/VmgC
+IkAQIAIEASJAECACBAFyA56ENHjCYQIiQBAgAgQBIkAQIAIEASJAECACBAEiQBAgAgQBIkAQIAIE
+ASJAECAChF2NeH8T7afX0zqozaGwkg2ZgLgEI0AQIJaQQzeV0JJdWk1AXIIRIAiQ9TwBzINqS/jw
+adsAAAAASUVORK5CYII=
 "
-       preserveAspectRatio="none"
-       height="19.711456"
-       width="19.711456"
-       x="224.36667"
-       y="127.79376" />
+         preserveAspectRatio="none"
+         height="4.8506927"
+         width="4.8506927"
+         x="54.529652"
+         y="105.25938" />
+      <image
+         y="124.97221"
+         x="33.936466"
+         width="4.8506927"
+         height="4.8506927"
+         preserveAspectRatio="none"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9 kTtIw1AUhv+makUqDnYQ6ZChOlkQFXGUViyChdJWaNXB5KYvaNKQpLg4Cq4FBx+LVQcXZ10dXAVB 8AHi5Oik6CIlnpsUWsR44HA//nv+w7nnAkKzylSzZxJQNctIJ2JiLr8qBl7RBx9lGGGJmXoys5iF Z3zdUy3FXZT38q77MwaVgskAn0g8z3TDIt4gnt20dM77xCFWlhTic+IJgwYkfuS67PIb55LDAu8Z MrLpOHGIWCx1sdzFrGyoxDPEEUXVqL+Qc1nhvMVZrdZZe07+wmBBW8lwnTKMBJaQRAoiZNRRQRUW onRqpJhI033Mwz/q+FPkkslVASPHAmpQITl+8D/4vVuzOD3ldgrGgN4X2/4YAwK7QKth29/Htt06 AfzPwJXW8deawNwn6Y2OFjkChraBi+uOJu8BlzvAyJMuGZIj+SmFYhF4P6NvygPDt8DAmru39j1O H4As7Wr5Bjg4BMZL1Hvd49393Xv7t6a9vx82Z3KPvIWJsgAAAAZiS0dEAP8A/wD/oL2nkwAAAAlw SFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+QGAQYwJn87rk0AAAHUSURBVHja7d3RioMwEEDRpPj/ vzx98KXQBsbGNsac81zo7nIZHSRujYiSUWvNfRBKKRFRM597+FMxkgARIAKEIbbswpG9qYQjDZmA uAQjQBAgC94rllIsHAxbTExAXIIRIAgQAYIAESAIEAGCABEgCBABggARIAgQAYIAESB8ZVvtFz77 LV/Oz5iACBAEiADBEvKzhaPnOywrJiACBAEiQJh4CelZLs5eBrI/i2XFBESAIEAECJMsIVdaOHq+ o2dZufNiYgIiQAQIAsQSYuGYZFkxAUGACBAEiCXkgjf0mIAgQAQIAsQSwovVnnqYgAgQBIgAYegS MuNB7X8sDQ6mgwARIAgQS8iiN9veZmUCIkAQIAIEASJAECACBAEiQBAgAgQBIkAQIAIEASJAECAX 5u1YDc56mIAIEASIAEGACBAEiABBgAgQBIgAQYAIEASIAEGACBAEiABBgAgQBIgAYedgeoN/VmgC IkAQIAIEASJAECACBAFyA56ENHjCYQIiQBAgAgQBIkAQIAIEASJAECACBAEiQBAgAgQBIkAQIAIE ASJAECAChF2NeH8T7afX0zqozaGwkg2ZgLgEI0AQIJaQQzeV0JJdWk1AXIIRIAiQ9TwBzINqS/jw adsAAAAASUVORK5CYII= "
+         id="image1124-9" />
+    </g>
   </g>
 </svg>
