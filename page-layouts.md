@@ -91,4 +91,4 @@
 
 ## 画面遷移
 
-![page-diagram.svg](./layout-design-img/page-diagram.svg)
+![page-diagram.png](./layout-design-img/page-diagram.png)
